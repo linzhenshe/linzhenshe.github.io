@@ -7,6 +7,13 @@
   <meta name="description" content="LINZHEN SHE 的个人网站，包含个人简介与论文。">
   <link rel="stylesheet" href="/site.css">
   <script src="/site.js" defer></script>
+
+  <style>
+    html:lang(zh) .home-caption-en,
+    html:lang(en) .home-caption-zh {
+      display: none;
+    }
+  </style>
 </head>
 <body>
   <div id="site" data-page="home">
@@ -17,10 +24,21 @@
           <a href="/about">关于</a>
           <a href="/publications">论文</a>
         </nav>
-        <button type="button" class="language-switch" lang="en" aria-label="Switch to English">EN</button>
+        <button type="button" class="language-switch" lang="en"
+                aria-label="Switch to English">EN</button>
       </header>
 
-      <main class="site-content home-content"></main>
+      <main class="site-content home-content">
+        <figure class="home-figure">
+          <img src="/lake-cover.jpg" alt="" width="1240" height="698">
+          <figcaption>
+            <h1>
+              <span class="home-caption-zh" lang="zh-CN">读书人</span>
+              <span class="home-caption-en" lang="en">A Reader</span>
+            </h1>
+          </figcaption>
+        </figure>
+      </main>
 
       <footer class="site-footer">
         <a href="/" lang="en">LINZHEN SHE</a>
