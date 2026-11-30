@@ -4,112 +4,153 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>关于 | LINZHEN SHE</title>
-  <meta name="description" content="Linzhen She 的个人简介、研究方向与联系方式。">
-  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/about/main.css">
   <script src="/site.js" defer></script>
 
   <style>
-    .site-content.about-content {
-      width: min(calc(100% - 2rem), 740px);
-      padding-block: 30px 48px;
-      font-size: 1rem;
-      line-height: 1.55;
+    #site {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
     }
 
-    .about-content h1 {
-      margin: 0 0 28px;
-      font-size: 2.25rem;
-      font-weight: 400;
-      line-height: 1.15;
+    .language-switch {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: #424242;
+      font: inherit;
+      cursor: pointer;
     }
 
-    .about-content p {
-      margin: 0 0 1em;
-    }
-
-    .about-content a {
-      color: #1765ce;
-    }
-
-    .about-content a:hover,
-    .about-content a:focus-visible {
+    .language-switch:hover {
       text-decoration: underline;
     }
 
-    .about-content .contact {
-      margin-top: 1.25rem;
-      padding-top: 0.75rem;
-      border-top: 1px solid #d5d9df;
-    }
-
-    .about-content .contact h2 {
-      margin: 0 0 0.75rem;
-      font-size: 1.25rem;
-      font-weight: 500;
-    }
-
-    html:lang(zh) .about-content article[lang="en"],
-    html:lang(en) .about-content article[lang="zh-CN"] {
+    html:lang(zh) .version-en,
+    html:lang(en) .version-zh {
       display: none;
+    }
+
+    @media screen and (max-width: 600px) {
+      .language-switch {
+        margin: 0 10px;
+        line-height: 2;
+      }
     }
   </style>
 </head>
 <body>
   <div id="site" data-page="about">
-    <div class="site-shell">
-      <header class="site-header">
-        <a class="site-name" href="/" lang="en">LINZHEN SHE</a>
-        <nav aria-label="主导航">
-          <a href="/about" aria-current="page">关于</a>
-          <a href="/publications">论文</a>
+    <header class="site-header">
+      <div class="wrapper">
+        <a class="site-title" rel="author" href="/">LINZHEN SHE</a>
+
+        <nav class="site-nav" aria-label="主导航">
+          <input type="checkbox" id="nav-trigger" class="nav-trigger">
+          <label for="nav-trigger" aria-label="展开导航">
+            <span class="menu-icon">
+              <svg viewBox="0 0 18 15" width="18" height="15" aria-hidden="true">
+                <path d="M0 0h18v3H0zM0 6h18v3H0zM0 12h18v3H0z"/>
+              </svg>
+            </span>
+          </label>
+          <div class="trigger">
+            <a class="page-link" href="/about" aria-current="page">关于</a>
+            <a class="page-link" href="/publications">论文</a>
+            <button class="language-switch" type="button" lang="en"
+                    aria-label="Switch to English">EN</button>
+          </div>
         </nav>
-        <button type="button" class="language-switch" lang="en"
-                aria-label="Switch to English">EN</button>
-      </header>
+      </div>
+    </header>
 
-      <main class="site-content about-content">
-        <!-- 中文正文 -->
-        <article lang="zh-CN">
-          <h1>关于我</h1>
+    <main class="page-content">
+      <div class="wrapper">
+        <!-- 中文：与下方英文逐段对应 -->
+        <article class="post version-zh" lang="zh-CN">
+          <header class="post-header">
+            <h1 class="post-title">关于我</h1>
+          </header>
 
-          <p>我是 Linzhen She。这个网站记录我的阅读、写作与研究。</p>
+          <div class="post-content">
+            <p>我是 Linzhen She。这个网站记录我的阅读、写作与研究。</p>
 
-          <p>我的研究兴趣包括［在这里填写你的研究方向］。</p>
+            <p>我的研究兴趣包括［研究方向］。目前，我关注［具体问题或正在进行的项目］。</p>
 
-          <p>我本科与研究生均就读于武汉大学新闻与传播学院。</p>
+            <p>我本科与研究生均就读于武汉大学新闻与传播学院。</p>
 
-          <p><a href="/attaches/CV.pdf">学术简历（PDF）</a></p>
+            <p>
+              <a href="/attaches/CV.pdf">学术简历（PDF）</a>
+              <!-- 如需显示 ORCID，填入编号后取消注释：
+              <br>ORCID：<a href="https://orcid.org/YOUR-ID">YOUR-ID</a>
+              -->
+            </p>
 
-          <section class="contact">
-            <h2>联系方式</h2>
-            <p>电子邮箱：［你的邮箱］</p>
-          </section>
+            <hr>
+
+            <h4>联系方式</h4>
+            <p>
+              Linzhen She<br>
+              ［院系］<br>
+              ［机构］<br>
+              ［城市、邮编］<br>
+              ［国家］
+            </p>
+          </div>
         </article>
 
-        <!-- 英文正文 -->
-        <article lang="en">
-          <h1>About</h1>
+        <!-- 英文：先编辑这里，再把对应段落译到上方 -->
+        <article class="post version-en" lang="en">
+          <header class="post-header">
+            <h1 class="post-title">About</h1>
+          </header>
 
-          <p>I’m Linzhen She. Here I share my reading, writing, and research.</p>
+          <div class="post-content">
+            <p>I am Linzhen She. This website is where I share my reading,
+              writing, and research.</p>
 
-          <p>My research interests include [your research interests].</p>
+            <p>My research interests include [research areas]. I am currently
+              exploring [research question or ongoing project].</p>
 
-          <p>I studied at the School of Journalism and Communication at Wuhan
-            University as both an undergraduate and a graduate student.</p>
+            <p>I completed my undergraduate and graduate studies at the
+              School of Journalism and Communication at Wuhan University.</p>
 
-          <p><a href="/attaches/CV.pdf">Curriculum Vitae (PDF)</a></p>
+            <p>
+              <a href="/attaches/CV.pdf">Curriculum Vitae (PDF)</a>
+              <!-- Optional ORCID:
+              <br>ORCID: <a href="https://orcid.org/YOUR-ID">YOUR-ID</a>
+              -->
+            </p>
 
-          <section class="contact">
-            <h2>Contact</h2>
-            <p>Email: [your email address]</p>
-          </section>
+            <hr>
+
+            <h4>Contact</h4>
+            <p>
+              Linzhen She<br>
+              [Department]<br>
+              [Institution]<br>
+              [City, postal code]<br>
+              [Country]
+            </p>
+          </div>
         </article>
-      </main>
+      </div>
+    </main>
 
-      <footer class="site-footer">
-        <a href="/" lang="en">LINZHEN SHE</a>
-      </footer>
-    </div>
+    <footer class="site-footer">
+      <div class="wrapper">
+        <h2 class="footer-heading">LINZHEN SHE</h2>
+        <div class="footer-col-wrapper">
+          <div class="footer-col footer-col-1">
+            <ul class="contact-list">
+              <li>LINZHEN SHE</li>
+              <!-- <li><a href="mailto:you@example.com">you@example.com</a></li> -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
   </div>
 </body>
 </html>
