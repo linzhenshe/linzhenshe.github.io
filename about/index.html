@@ -4,9 +4,59 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>关于 | LINZHEN SHE</title>
-  <meta name="description" content="LINZHEN SHE 的个人简介。">
+  <meta name="description" content="LINZHEN SHE 的个人简介、研究方向与联系方式。">
   <link rel="stylesheet" href="/site.css">
   <script src="/site.js" defer></script>
+
+  <style>
+    .site-content.about-content {
+      width: min(calc(100% - 2rem), 64rem);
+      padding-block: clamp(2rem, 5vw, 4rem);
+      font-size: clamp(1rem, 0.94rem + 0.35vw, 1.2rem);
+      line-height: 1.65;
+    }
+
+    .about-content h1 {
+      margin: 0 0 clamp(1.5rem, 4vw, 2.75rem);
+      font-size: clamp(2.5rem, 5.5vw, 4rem);
+      font-weight: 400;
+      line-height: 1.1;
+    }
+
+    .about-content p {
+      margin: 0 0 1.1em;
+    }
+
+    .about-content a {
+      color: #1765ce;
+    }
+
+    .about-content a:hover,
+    .about-content a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .about-content .about-contact {
+      margin-top: 1.75rem;
+      padding-top: 0.65rem;
+      border-top: 1px solid #b6bdc5;
+    }
+
+    .about-contact h2 {
+      margin: 0 0 1rem;
+      font-size: clamp(1.4rem, 3vw, 1.8rem);
+      font-weight: 400;
+    }
+
+    .about-contact address {
+      font-style: normal;
+    }
+
+    html:lang(zh) .about-content [lang="en"],
+    html:lang(en) .about-content [lang="zh-CN"] {
+      display: none;
+    }
+  </style>
 </head>
 <body>
   <div id="site" data-page="about">
@@ -22,9 +72,52 @@
       </header>
 
       <main class="site-content about-content">
-        <article>
-          <h1 data-about-heading>关于我</h1>
-          <p data-about-bio>我本科与研究生均就读于武汉大学新闻与传播学院。这里记录我的阅读、写作与研究。</p>
+        <!-- 中文正文 -->
+        <article lang="zh-CN">
+          <h1>关于我</h1>
+
+          <p>我是 Linzhen She。这个网站记录我的阅读、写作与研究。</p>
+
+          <p>我的研究兴趣包括［研究方向］。目前，我关注［具体问题或正在进行的项目］。</p>
+
+          <p>我本科与研究生均就读于武汉大学新闻与传播学院。</p>
+
+          <p>
+            <a href="/attaches/CV.pdf">学术简历（PDF）</a><br>
+            <!-- ORCID：<a href="https://orcid.org/你的编号">你的编号</a> -->
+          </p>
+
+          <section class="about-contact">
+            <h2>联系方式</h2>
+            <address>
+              Linzhen She<br>
+              电子邮箱：［你的邮箱］
+            </address>
+          </section>
+        </article>
+
+        <!-- 英文正文 -->
+        <article lang="en">
+          <h1>About</h1>
+
+          <p>I’m Linzhen She. Here I share my reading, writing, and research.</p>
+
+          <p>My research interests include [research areas]. I am currently working on [research question or project].</p>
+
+          <p>I studied at the School of Journalism and Communication at Wuhan University as both an undergraduate and a graduate student.</p>
+
+          <p>
+            <a href="/attaches/CV.pdf">Curriculum Vitae (PDF)</a><br>
+            <!-- ORCID: <a href="https://orcid.org/YOUR-ID">YOUR-ID</a> -->
+          </p>
+
+          <section class="about-contact">
+            <h2>Contact</h2>
+            <address>
+              Linzhen She<br>
+              Email: [your email address]
+            </address>
+          </section>
         </article>
       </main>
 
